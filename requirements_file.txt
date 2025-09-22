@@ -1,0 +1,19 @@
+# Core web framework
+streamlit>=1.28.0
+
+# Data manipulation and analysis
+pandas>=1.5.0
+
+# Visualization libraries
+matplotlib>=3.6.0
+plotly>=5.15.0
+
+# Excel file support (optional but recommended)
+openpyxl>=3.1.0
+
+# Additional dependencies for enhanced functionality
+numpy>=1.24.0
+
+# Development and testing (optional)
+# pytest>=7.0.0
+# flake8>=6.0.0
